@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HAPPIEST Birthday CHICHU</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+    }
+
+    .container {
+      text-align: center;
+      color: white;
+    }
+
+    h1 {
+      font-size: 60px;
+      animation: glow 1.5s infinite alternate;
+    }
+
+    p {
+      font-size: 24px;
+      margin-top: 10px;
+    }
+
+    .cake {
+      font-size: 100px;
+      margin-top: 20px;
+      animation: bounce 1s infinite;
+    }
+
+    @keyframes glow {
+      from {
+        text-shadow: 0 0 10px white, 0 0 20px yellow;
+      }
+      to {
+        text-shadow: 0 0 20px white, 0 0 40px orange;
+      }
+    }
+
+    @keyframes bounce {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-20px);
+      }
+    }
+
+    .balloon {
+      position: absolute;
+      bottom: -150px;
+      width: 60px;
+      height: 80px;
+      background: red;
+      border-radius: 50%;
+      animation: float 6s infinite;
+    }
+
+    .balloon::after {
+      content: '';
+      position: absolute;
+      width: 2px;
+      height: 50px;
+      background: white;
+      left: 50%;
+      top: 80px;
+    }
+
+    .balloon:nth-child(1) {
+      left: 10%;
+      background: #ff4d4d;
+      animation-duration: 5s;
+    }
+
+    .balloon:nth-child(2) {
+      left: 30%;
+      background: #4da6ff;
+      animation-duration: 7s;
+    }
+
+    .balloon:nth-child(3) {
+      left: 50%;
+      background: #66ff66;
+      animation-duration: 6s;
+    }
+
+    .balloon:nth-child(4) {
+      left: 70%;
+      background: #ffcc00;
+      animation-duration: 8s;
+    }
+
+    .balloon:nth-child(5) {
+      left: 90%;
+      background: #cc66ff;
+      animation-duration: 5s;
+    }
+
+    @keyframes float {
+      from {
+        transform: translateY(0);
+      }
+      to {
+        transform: translateY(-120vh);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>🎉 Happiest Birthday chichuu! 🎂</h1>
+    <p>Wishing you joy, happiness, and lots of cake!</p>
+    <div class="cake">🎂</div>
+  </div>
+
+  <!-- Balloons -->
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+
+</body>
+</html>
